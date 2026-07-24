@@ -115,8 +115,9 @@ Returns `{"status": "ok", "cache_size": <int>}` — used for uptime checks.
 
 ## AI usage note
 
-I used an AI assistant to scaffold the FastAPI structure (middleware,
-schemas, error mapping) and to draft the test suite skeleton, then rewrote
-the audit-error taxonomy, the ordering of rate-limiting vs. validation, and
-the cache/rate-limiter internals myself, and added the test cases for
-upstream failure modes that the first draft was missing.
+I used an AI assistant to scaffold the FastAPI structure — the middleware,
+schemas, and error-handling pattern — and to draft the initial test suite.
+I then reworked the ordering of rate-limiting vs. validation, rewrote the
+cache and rate-limiter internals to fit my own reasoning about correctness,
+and added extra tests for upstream failure cases (timeout, connection
+errors) that the first draft was missing.
